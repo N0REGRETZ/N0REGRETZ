@@ -1,3 +1,5 @@
+<p align="center">
+<img src=https://files.catbox.moe/30zxiy.webp
 <div align="center">
     <img width="800" height="450" alt="Image" src="https://files.catbox.moe/a71v5y.gif" />
 ㅤ
@@ -8,9 +10,7 @@
 </p>
 
 <p align="center">
-<b>Refer to me as Red, Ryker, or Drifter.</b>
-</p>
-<p align="center">
+Refer to me as either Red, Ryker or Drifter.
 ㅤ
 </p>
 
@@ -60,6 +60,8 @@ I am often offtab and won't respond to things in time. I also tend to be a bit a
     
 [![BLOODLUST](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FFFFFF&center=true&multiline=true&width=435&lines=THE+DRIFTER)]()
 </div>
+<div align="center">
+    <img width="800" height="450" alt="Image" src="https://files.catbox.moe/lr28hc.gif" />
 
 <div align="center">
 
@@ -68,12 +70,4 @@ I am often offtab and won't respond to things in time. I also tend to be a bit a
 </p>
 </div>
 
-<p align="center">
-ㅤ
-</p>
-
-</div>
-
-<p align="center">
-HERE KITTY KITTY.  
-</p>
+![BLOODSUCKER](https://files.catbox.moe/qw7nqw.webp) ![BLOODBLOODBLOOD](https://files.catbox.moe/ih708d.webp) ![BITE](https://files.catbox.moe/k7fnlg.webp) ![FEED](https://files.catbox.moe/bbm0dg.webp) ![BAT](https://files.catbox.moe/t8cuf1.webp)

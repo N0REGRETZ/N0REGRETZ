@@ -1,5 +1,5 @@
 <div align="center">
-    <img width="250" height="40" alt="Image" src="https://files.catbox.moe/a71v5y.gif" />
+    <img width="50%" height="auto" alt="Image" src="https://files.catbox.moe/a71v5y.gif" />
 ㅤ
 </p>
 
@@ -27,7 +27,7 @@ I am aware I cannot control people, but please do be weary.
 <p align="center">
 ㅤ
 <div align="center">
-    <img width="250" height="40" alt="Image" src="https://files.catbox.moe/i89de2.gif" />
+    <img width="50%" height="auto" alt="Image" src="https://files.catbox.moe/i89de2.gif" />
 
 <p align="center">
 </p>
